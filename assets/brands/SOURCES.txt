@@ -1,0 +1,9 @@
+Tool marks: Simple Icons v13.21.0
+Source: https://github.com/simple-icons/simple-icons/tree/13.21.0
+Downloaded from: https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/
+Project license: see LICENSE.md
+Brand marks belong to their respective owners. No endorsement is implied.
+
+Excel, Power BI, VS Code marks: Simple Icons v11.15.0
+https://cdn.jsdelivr.net/npm/simple-icons@11.15.0/icons/
+R and Git: Simple Icons v13.21.0
