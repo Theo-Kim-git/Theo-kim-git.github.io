@@ -36,7 +36,7 @@ header{position:sticky;top:0;z-index:20;box-shadow:0 1px 0 #ffffff20}html{scroll
 
 .classified-tools{align-items:center}.classified-tools li{display:inline-flex;align-items:center;gap:8px;min-height:36px}.classified-tools .tool-tag{background:#fff;border:1px solid #d6e0d0;padding:7px 10px;font-weight:600}.classified-tools img{display:block;object-fit:contain;flex-shrink:0}
 
-.skill-methods,.skill-tools{margin-top:19px}.skill-methods h4,.skill-tools h4{font-size:.875rem;font-weight:650;color:#53685c;letter-spacing:.015em}.skill-card .skill-methods .tags,.skill-card .skill-tools .tags{margin:9px 0 0}.skill-tools{padding-top:16px;border-top:1px solid #e1e8dc}.skill-card .skill-evidence{margin-top:24px}.method-tags li{background:transparent;padding:0;color:#38573f}.method-tags{gap:5px 14px}.method-tags li:not(:last-child)::after{content:"·";margin-left:14px;color:#8da188}
+.skill-methods,.skill-tools{margin-top:19px}.skill-methods h4,.skill-tools h4{font-size:.875rem;font-weight:650;color:#53685c;letter-spacing:.015em}.skill-card .skill-methods .tags,.skill-card .skill-tools .tags{margin:9px 0 0}.skill-tools{padding-top:16px;border-top:1px solid #e1e8dc}.skill-card .skill-evidence{margin-top:24px}.method-tags li{background:transparent;padding:0;color:#38573f}.method-tags{gap:5px 14px}.method-tags li:not(:last-child)::after{content:"/";margin-left:14px;color:#8da188}
 
 .tools-heading{margin:48px 0 26px;padding-top:36px;border-top:1px solid #cdd9c7}.tools-heading h2{font-size:var(--type-section);margin-top:8px}.analysis-skills .method-tags{margin-top:18px;display:block}.analysis-skills .method-tags li{display:block;line-height:1.85}.analysis-skills .method-tags li::after{content:none}.tools-only .classified-tools{margin-bottom:0}.tool-category h3{font-size:var(--type-card)}.analysis-skills .skill-evidence{margin-top:auto}.analysis-skills .method-tags{margin-bottom:24px}
 
@@ -80,3 +80,5 @@ header{position:sticky;top:0;z-index:20;box-shadow:0 1px 0 #ffffff20}html{scroll
 .market-total strong { display: block; font-size: 2rem; color: var(--forest); font-variant-numeric: tabular-nums; }
 .market-total p { font-size: .9375rem; }
 @media (max-width: 1050px) { .market-comparison { grid-template-columns: minmax(0, 1fr); } }
+.timeline article .organization~p{color:var(--muted);line-height:1.85}
+.timeline article .organization~p+p{margin-top:1em}
